@@ -36,14 +36,14 @@ Each model percentage uses completions in its own category as the denominator. C
 | B1 | 6,749; 13,415 | 6,749 ÷ 13,415 | 50.31% | Written as about 50.3% |
 | B1 | 13,415; 6,749 | 13,415 − 6,749 = 6,666; 6,666 ÷ 13,415 | 49.69% | Written as about 49.7% |
 | B1 | 50 h 20 min | 50.33 ÷ 24 | 2.097 days | Written as about 2.1 days |
-| B2 | Video 85% (rounding range 84.5%–85.5%); 13,415; 6,749; 6,666 | (13,415 × 84.5% − 6,749) ÷ 6,666 to (13,415 × 85.5% − 6,749) ÷ 6,666 | 68.8%–70.8% | Written only as "about seven-tenths" |
+| B2 | Video 85% (rounding range 84.5%–85.5%); 13,415; 6,749; 6,666 | (13,415 × 84.5% − 6,749) ÷ 6,666 to (13,415 × 85.5% − 6,749) ÷ 6,666 | 68.8%–70.8% | Written only as "about 70%" |
 | B3 | 6,749; 50 h 20 min | 6,749 ÷ 50.33 | About 134 per hour | 3,600 ÷ 134 ≈ one every 27 seconds |
-| B4 | 33; 68 | 33 ÷ 68 | 48.5% | Written as about 49% |
+| B4 | 33; 68 | 33 ÷ 68 | 48.53% | Written as about 49% |
 | B4 | Models used, by category | Voice 6/6, video 19/35, image 8/24, text 0/3 | Total 33 | None |
 | B6 | 25%, 18%, 15% | 25 + 18 + 15 | 58% | Published percentages added directly |
 | B7 | Top-model share per category | Sorted low to high | Voice 25%, text 47%, image 73%, video 85% | None |
-| B8 | 68; 306 | 68 ÷ 306 | 22.2% | Written as about 22% |
-| B8 | 35; 68 | 35 ÷ 68 | 51.5% | Written as about 51% |
+| B8 | 68; 306 | 68 ÷ 306 | 22.22% | Written as about 22% |
+| B8 | 35; 68 | 35 ÷ 68 | 51.47% | Written as about 51% |
 | B10 | Video success rate 98.4%, text success rate 99.9% (cases where the service was temporarily at capacity and asked the user to try again later are not counted) | (100 − 98.4) × 10; (100 − 99.9) × 10 | About 16 and about 1 not completed per 1,000 | Whole numbers |
 
 Assumption in B2: every campaign completion is a video completion.
@@ -101,7 +101,7 @@ What the table gives (approximate):
 
 - Nov 9 about 430, Nov 10 about 720, Nov 11 about 830, Nov 12 about 680. The four days sum to 2,659, written as about 2,660.
 - 2,659 ÷ 2,925 = 90.9%, written as about nine-tenths (91%).
-- Nov 7–30 minus those four days leaves 20 days with 260 in total. 260 ÷ 20 = about 13 per day.
+- Nov 7–30 minus those four days leaves 20 days totaling 260 (2,925 − 6 on Nov 5 − 2,659). 260 ÷ 20 = about 13 per day.
 - The report gives a post-campaign daily average of 122. Four peak days pull that average up, so read it alongside the daily curve.
 - Cause of the four-day peak: unknown. The report does not explain it and we do not speculate.
 
