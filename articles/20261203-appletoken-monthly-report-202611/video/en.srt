@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:03,750
+What does one AI platform actually do in a month?
+
+2
+00:00:03,750 --> 00:00:08,140
+Here is first-hand data from AppleToken, November 2026.
+
+3
+00:00:08,140 --> 00:00:12,730
+The month closed with 13,415 completed generations.
+
+4
+00:00:12,730 --> 00:00:15,240
+Video made up 85% of them.
+
+5
+00:00:15,240 --> 00:00:19,320
+Half of that came from just over two days.
+
+6
+00:00:19,320 --> 00:00:25,010
+One campaign produced 6,749 completions, 50.3% of the month.
+
+7
+00:00:25,010 --> 00:00:28,680
+After the campaign, minimax-h3 averaged 122 a day.
+
+8
+00:00:28,680 --> 00:00:32,920
+But the daily chart shows about nine in ten landed on four days.
+
+9
+00:00:32,920 --> 00:00:35,060
+The average alone misleads.
+
+10
+00:00:35,060 --> 00:00:39,950
+The top model's share varies a lot by type.
+
+11
+00:00:39,950 --> 00:00:44,830
+Speech 25%, text 47%, image 73%, video 85%.
+
+12
+00:00:44,830 --> 00:00:47,500
+68 models were added this month.
+
+13
+00:00:47,500 --> 00:00:50,680
+33 of them were used in the same month.
+
+14
+00:00:50,680 --> 00:00:54,040
+This is one platform and one month, not the whole market.
+
+15
+00:00:54,040 --> 00:00:57,700
+Full data and methods are linked below.
