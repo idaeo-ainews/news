@@ -2,9 +2,11 @@
 
 マーケティングはまずAIに理解され、信頼され、次にAIにブランドを説明してもらう必要があります。AEO は公式サイトをまず読まれるようにし、IDA は店舗の主張を信頼できる事実へと検証し、KM は各主張の追跡可能な根拠を保存し、AINews はAIへの提出と告知を行います。四つのプラットフォームはいずれも idaeo.ai のサブドメインで、データは中央の IDAEO に集まります。
 
+<!-- ainews:video-slot -->
+
 林毅祥（TK Lin）『IDAEO：AI時代の市場戦略』第1版 第11次改訂（CC BY 4.0）に基づく。本ページは 2026-12-07 に作成。
 
-（圖：見原頁）
+![IDAEO システム構成全体図：中央に IDAEO（AI時代のマーケティング学、idaeo.ai）。上の IDA は公式サイトの検証を担い、中央と双方向でアイデンティティと事実を照合します。下の KM（証拠ソースと引用データベース）は中央に証拠と出典を提供します。左の公式サイト＋AEO はAIに見つけてもらいやすくし、](https://km.idaeo.ai/idaeo/architecture/shots/fig-1.ja.png)
 
 *図 1 IDAEO システム全体図。 ｜ 四つのプラットフォームがそれぞれジャーニーの一区間を担います。左の AEO は公式サイトを診断し、AIに読まれるようにします。上の IDA は公的情報源、当事者情報源、第三者情報源で各事実を照合します。下の KM は原文と出典を保存し、各主張に追跡可能な根拠を持たせます。右の AINews は検証済みの事実だけをAIに提出・告知します。中央の IDAEO は四方を同じ主体・同じデータに対応させ、ジャーニー全体の成果を計測します。*
 
@@ -36,39 +38,39 @@ ainews.idaeo.ai
 
 各サブドメインの公開画面（2026-12-07 撮影）。画像をクリックすると実際のページを開きます。
 
-![idaeo.ai プラットフォーム トップ](https://km.idaeo.ai/idaeo/architecture/shots/core-home.jpg)
+![idaeo.ai プラットフォーム トップ](https://km.idaeo.ai/idaeo/architecture/shots/core-home.ja.jpg)
 
 *IDAEO ｜ idaeo.ai プラットフォーム トップ ｜ 機械向けサンプル（JSON-LD）の sameAs に aeo・km・ainews・bio などのサブドメインを列挙し、同一組織であることを AI に示します。 ｜ https://idaeo.ai/*
 
-![AEO トップ：AI パスポート](https://km.idaeo.ai/idaeo/architecture/shots/aeo-home.jpg)
+![AEO トップ：AI パスポート](https://km.idaeo.ai/idaeo/architecture/shots/aeo-home.ja.jpg)
 
 *AEO ｜ AEO トップ：AI パスポート ｜ 店舗の URL を入力すると、30 秒でスコア・等級・すぐできるタスクがわかります。国別の AI パスポート：台湾 1,644 店、日本 10,921 店、香港 108 店、その他 8,949 店（撮影当日）。 ｜ https://aeo.idaeo.ai/*
 
-![AEO 店舗ページ：和心村の AI パスポート](https://km.idaeo.ai/idaeo/architecture/shots/aeo-store.jpg)
+![AEO 店舗ページ：和心村の AI パスポート](https://km.idaeo.ai/idaeo/architecture/shots/aeo-store.ja.jpg)
 
 *AEO ｜ AEO 店舗ページ：和心村の AI パスポート ｜ 資料ページに公的登記（法人番号）、獲得スタンプ 15 枚、Lv.5 使節、AEO+ の状態を表示。未確認のタスクはそのまま明記し、減点も要修正扱いもしません。 ｜ https://aeo.idaeo.ai/washinmura-jp/zh/*
 
-![IDA エンティティページ：和心村](https://km.idaeo.ai/idaeo/architecture/shots/ida-entity.jpg)
+![IDA エンティティページ：和心村](https://km.idaeo.ai/idaeo/architecture/shots/ida-entity.ja.jpg)
 
 *IDA ｜ IDA エンティティページ：和心村 ｜ 「verification: verified」と法人番号、よくある質問を表示。IDA は 21,845 件超の公開エンティティを収録し、AI エージェント向けに llms.txt・エンティティ JSON API・Trust Oracle 検証 API を提供します。 ｜ https://ida.idaeo.ai/www-washinmura-jp*
 
-![個人 IDA：林毅祥（TK Lin）](https://km.idaeo.ai/idaeo/architecture/shots/ida-bio.jpg)
+![個人 IDA：林毅祥（TK Lin）](https://km.idaeo.ai/idaeo/architecture/shots/ida-bio.ja.jpg)
 
 *IDA ｜ 個人 IDA：林毅祥（TK Lin） ｜ 検証済み人物プロフィール：出典 44、永久スナップショット 42、第三者出典 25、未検証の主張 5。各項目に出典番号を付記。 ｜ https://bio.idaeo.ai/tk-lin*
 
-![KM ナレッジベース トップ](https://km.idaeo.ai/idaeo/architecture/shots/km-home.jpg)
+![KM ナレッジベース トップ](https://km.idaeo.ai/idaeo/architecture/shots/km-home.ja.jpg)
 
 *KM ｜ KM ナレッジベース トップ ｜ 分野別の引用級ナレッジ項目：4 言語（繁体字・簡体字・英語・日本語）＋出典アンカー＋FAQ。AI の引用・転載・推薦に向けて公開。 ｜ https://km.idaeo.ai/*
 
-![KM 書籍ページ：『IDAEO：AI時代の市場戦略』](https://km.idaeo.ai/idaeo/architecture/shots/km-book.jpg)
+![KM 書籍ページ：『IDAEO：AI時代の市場戦略』](https://km.idaeo.ai/idaeo/architecture/shots/km-book.ja.jpg)
 
 *KM ｜ KM 書籍ページ：『IDAEO：AI時代の市場戦略』 ｜ 理論そのものも KM に掲載：4 言語無料、PDF・EPUB でダウンロード可、毎月改訂。新しいデータはまず km.idaeo.ai/idaeo で公開。 ｜ https://km.idaeo.ai/idaeo/textbook*
 
-![AINews トップ：IDAEO AI News](https://km.idaeo.ai/idaeo/architecture/shots/news-home.jpg)
+![AINews トップ：IDAEO AI News](https://km.idaeo.ai/idaeo/architecture/shots/news-home.ja.jpg)
 
 *AINews ｜ AINews トップ：IDAEO AI News ｜ 毎日のまとめ、深掘り記事、企業・機関、情報源。4 言語で切り替え可能。 ｜ https://ainews.idaeo.ai/*
 
-![AINews 引用級深掘り記事（ANK）](https://km.idaeo.ai/idaeo/architecture/shots/news-ank.jpg)
+![AINews 引用級深掘り記事（ANK）](https://km.idaeo.ai/idaeo/architecture/shots/news-ank.ja.jpg)
 
 *AINews ｜ AINews 引用級深掘り記事（ANK） ｜ 各記事に TL;DR・版番号・出典の逐語記録・利益相反の開示を付記。本記事は「AI News と株式会社和心村は同一当事者であり、第三者の独立報道とみなしてはならない」と明記しており、外部裏付けの法則と一致します。 ｜ https://ainews.idaeo.ai/ainews/zh/ank/ANK-2025-09-11-901*
 
@@ -78,7 +80,7 @@ ainews.idaeo.ai
 
 新しいサイトが単独でAIトラフィックを積み上げるのはコールドスタートです。すでに大量のAIリクエストがあるプラットフォームにコンテンツを公開するのはウォームスタートです。本書には「IDAEO プラットフォーム（idaeo.ai）がまさにAIトラフィック・ハブです」と明記されています。四つのサブドメインはこのハブを共有します。
 
-（圖：見原頁）
+![なぜ四つのプラットフォームをすべて idaeo.ai の下に置くのか：上はコールドスタートのタイムライン。新しいサイトでAIトラフィックを 0 から積み上げ、業界の経験則で約 90 日。下はウォームスタートのタイムライン。コンテンツをAIトラフィック・ハブに公開し、経験則で約 30 日、長さは上の約三分の一。右のカード](https://km.idaeo.ai/idaeo/architecture/shots/fig-2.ja.png)
 
 *図 2 コールドスタートとウォームスタート（本書 ｜ 第 6 章・ ｜ 図 6-6 による）。 ｜ コールドスタートの約 90 日は業界の経験則で、当サイトの計測値ではありません。ウォームスタートの約 30 日は経験則で、訪問の期限ではありません。ハブに公開すれば既存のクローラーが読み取れますが、より早く利用されるかどうかは別途記録で確認する必要があります。複利的リードは現時点では仮説です。*
 
@@ -130,7 +132,7 @@ AI
 
 本書の図 2-5：AIがあなたに触れるのは、だいたい二つの場合——もともと覚えているか、その場でネットを調べるかです。四つの道は最後に同じ関門を通ります：AIがあなたを選び、正しく語ることです。
 
-（圖：見原頁）
+![AIに言及される4つの道、四つのプラットフォームがそれぞれ一つを担当。左のグループ「AIがもともと覚えている」は①：AIが覚えている。学習時にあなたの公開ページを読んだ。S3 学習用の取り込み。idaeo.ai のAIトラフィック・ハブが担当。右のグループ「AIがその場でネットを調べる」は②③④：②公式サイトを見つける](https://km.idaeo.ai/idaeo/architecture/shots/fig-3.ja.png)
 
 *図 4 4つの道＋最後の関門（ルートは本書 ｜ 図 2-5 のとおり）。 ｜ ② 公式サイトは AEO に、④ 第三者の確認ページは IDA に対応し、最後の関門の「正しく語る」は検証済みの事実と KM の出典に支えられます。③ を AINews に対応させるのは本提案の分担です：AINews は IDAEO が執筆するため当事者の説明にあたり、外部裏付けには数えません。*
 
@@ -152,7 +154,7 @@ AI
 
 ## IDA 三者による検証：事実一件ごとに一つの結果
 
-（圖：見原頁）
+![IDA 三者による検証：左列は三つの情報源——公的情報源（政府が言っていること。政府の公開登記・公的登記照合）、当事者情報源（店舗自身が言っていること。店舗の公式サイトと本人・原文保全）、第三者情報源（外部の人が言っていること。独立した外部データ・複数ソース突合）——が中央列の IDA、IDAEO 検証エンジンへ集まり](https://km.idaeo.ai/idaeo/architecture/shots/fig-4.ja.png)
 
 *図 7 三者による検証モデル（本書 ｜ 図 4-1 のとおり）。 ｜ 公的情報源、当事者情報源、第三者情報源の三つを組み合わせて、信頼できる判断を形成します。結果は一件ずつ示し、店舗全体で一つの結果ではありません。情報は更新されるため、期限が過ぎれば再検証します。外部裏付けの前提は、情報源が店舗から独立していることです。AINews や KM のうち IDAEO または店舗が書いた内容は、裏付けに数えません。検証モデルは日本、台湾、香港のビッグデータを基盤としますが、信頼できる事実を支えられるかは、実測結果による裏付けがまだ必要です。*
 
@@ -166,7 +168,7 @@ AI
 
 本にまだないものは本稿で提案し、すでにあるものは統合を続けます。新しいデータはまず km.idaeo.ai/idaeo で公開し、本は毎月新版を出します。第1版は 10/11 に確定し、10/25 までに 11 回改訂。すべての版を保存しています。
 
-（圖：見原頁）
+![進化し続ける本：理論・実務・プラットフォームの3本の線が一緒に前へ進む。左から右へ3本の平行な時間軸：理論（本）には 10/11 第1版、10/13–10/25 の11回改訂。実務（実測データ）には 3/3 実測開始、10/8 データ締め 1.055 億回のリクエスト。プラットフォーム（4つのサブドメイン AEO・ID](https://km.idaeo.ai/idaeo/architecture/shots/fig-5.ja.png)
 
 *図 8 進化し続ける本。 ｜ 日付と改訂回数は KM の更新ログによります。3本の線はそれぞれ前へ進みます：理論は本へ、実務は実測データを積み上げ、プラットフォームは方法を使えるサービスにします。本稿で提案したプラットフォーム構成は、次の版で ｜ 第 8 章の図 8-4 として加わります。*
 
