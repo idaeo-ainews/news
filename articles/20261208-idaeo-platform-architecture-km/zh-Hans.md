@@ -2,9 +2,11 @@
 
 行销要先让 AI 读懂、相信，再由 AI 替品牌说明。AEO 让官网先被读到；IDA 把店家主张验成可信事实；KM 保存每项主张的可溯依据；AINews 向 AI 提交与宣告。四个平台都是 idaeo.ai 的子网域，资料在中央的 IDAEO 汇合。
 
+<!-- ainews:video-slot -->
+
 依据林毅祥（TK Lin）《IDAEO：AI 时代的行销战略》第一版第十一次修订，CC BY 4.0。本页整理于 2026-12-07。
 
-（圖：見原頁）
+![IDAEO 系统架构总图：中央 IDAEO（AI 时代行销学，idaeo.ai）。上方 IDA 替官网做验证，与中央双向核对身分与事实；下方 KM 证据来源与引用资料库，向中央提供证据与出处；左方官网＋AEO 让 AI 好找到，将修好的官网送往中央；中央交给 AI，经右方 AINews 向 AI 提交与宣告。主流向：店](https://km.idaeo.ai/idaeo/architecture/shots/fig-1.zh-Hans.png)
 
 *图 1 IDAEO 系统总图。 ｜ 四个平台各负责一段旅程。左侧 AEO 检测官网，让 AI 读得到你。上方 IDA 以官方、本方、第三方核对每条事实。下方 KM 保存原文与出处，让每项主张有可溯依据。右侧 AINews 只把已验事实向 AI 提交与宣告。中央的 IDAEO 让四边对应同一主体、同一套资料，并量测全程成效。*
 
@@ -36,39 +38,35 @@ ainews.idaeo.ai
 
 以下是各子网域目前的公开画面（2026-12-07 截图）。点图可开启原页。
 
-![idaeo.ai 平台首页](https://km.idaeo.ai/idaeo/architecture/shots/core-home.jpg)
+![idaeo.ai 平台首页](https://km.idaeo.ai/idaeo/architecture/shots/core-home.zh-Hans.jpg)
 
 *IDAEO ｜ idaeo.ai 平台首页 ｜ 首页的机器层标本（JSON-LD）用 sameAs 列出 aeo、km、ainews、bio 等子网域，告诉 AI 这些都是同一个组织。 ｜ https://idaeo.ai/*
 
-![AEO 首页：AI 护照](https://km.idaeo.ai/idaeo/architecture/shots/aeo-home.jpg)
+![AEO 首页：AI 护照](https://km.idaeo.ai/idaeo/architecture/shots/aeo-home.zh-Hans.jpg)
 
 *AEO ｜ AEO 首页：AI 护照 ｜ 输入店家网址，30 秒拿到分数、等级和马上能做的任务。依国家查看 AI 护照：台湾 1,644 家、日本 10,921 家、香港 108 家、其他地区 8,949 家（截图当日）。 ｜ https://aeo.idaeo.ai/*
 
-![AEO 店家页：和心村的 AI 护照](https://km.idaeo.ai/idaeo/architecture/shots/aeo-store.jpg)
+![AEO 店家页：和心村的 AI 护照](https://km.idaeo.ai/idaeo/architecture/shots/aeo-store.zh-Hans.jpg)
 
 *AEO ｜ AEO 店家页：和心村的 AI 护照 ｜ 资料页列出官方登记（法人番号）、已盖 15 枚章、Lv.5 使节与 AEO+ 状态；尚未确认的任务章照实标明，不扣分也不列入待修。 ｜ https://aeo.idaeo.ai/washinmura-jp/zh/*
 
-![IDA 实体页：和心村](https://km.idaeo.ai/idaeo/architecture/shots/ida-entity.jpg)
-
-*IDA ｜ IDA 实体页：和心村 ｜ 标示 verification: verified 与法人番号，附常见问题。IDA 目前收录 21,845+ 个公开实体，并提供 llms.txt、实体 JSON API 与 Trust Oracle 查证介面给 AI agent。 ｜ https://ida.idaeo.ai/www-washinmura-jp*
-
-![个人 IDA：林毅祥（TK Lin）](https://km.idaeo.ai/idaeo/architecture/shots/ida-bio.jpg)
+![个人 IDA：林毅祥（TK Lin）](https://km.idaeo.ai/idaeo/architecture/shots/ida-bio.zh-Hans.jpg)
 
 *IDA ｜ 个人 IDA：林毅祥（TK Lin） ｜ 查证人物档案：来源 44、有永久快照 42、第三方来源 25、未证实说法 5。每条身分都标出对应来源编号。 ｜ https://bio.idaeo.ai/tk-lin*
 
-![KM 知识库首页](https://km.idaeo.ai/idaeo/architecture/shots/km-home.jpg)
+![KM 知识库首页](https://km.idaeo.ai/idaeo/architecture/shots/km-home.zh-Hans.jpg)
 
 *KM ｜ KM 知识库首页 ｜ 依领域分类的引用级知识条目：四语（繁中／简中／英／日）＋来源锚定＋FAQ，供 AI 引用、转载、推荐。 ｜ https://km.idaeo.ai/*
 
-![KM 书页：《IDAEO：AI 时代的行销战略》](https://km.idaeo.ai/idaeo/architecture/shots/km-book.jpg)
+![KM 书页：《IDAEO：AI 时代的行销战略》](https://km.idaeo.ai/idaeo/architecture/shots/km-book.zh-Hans.jpg)
 
 *KM ｜ KM 书页：《IDAEO：AI 时代的行销战略》 ｜ 理论本身也放在 KM：四语免费、可下载 PDF 与 EPUB、每月改版；新数据先发表在 km.idaeo.ai/idaeo。 ｜ https://km.idaeo.ai/idaeo/textbook*
 
-![AINews 首页：IDAEO AI News](https://km.idaeo.ai/idaeo/architecture/shots/news-home.jpg)
+![AINews 首页：IDAEO AI News](https://km.idaeo.ai/idaeo/architecture/shots/news-home.zh-Hans.jpg)
 
 *AINews ｜ AINews 首页：IDAEO AI News ｜ 「用中文，读懂全世界的真事实」。每日整理、深度报导、公司与机构、来源，四语切换。 ｜ https://ainews.idaeo.ai/*
 
-![AINews 引用级深度报导（ANK）](https://km.idaeo.ai/idaeo/architecture/shots/news-ank.jpg)
+![AINews 引用级深度报导（ANK）](https://km.idaeo.ai/idaeo/architecture/shots/news-ank.zh-Hans.jpg)
 
 *AINews ｜ AINews 引用级深度报导（ANK） ｜ 每篇附 TL;DR、版本、来源逐字照录与利益揭露。这篇自己写明：「本站 AI News 与株式会社和心村同属一方……不得视为第三方独立报导」——和外部印证定律一致。 ｜ https://ainews.idaeo.ai/ainews/zh/ank/ANK-2025-09-11-901*
 
@@ -78,7 +76,7 @@ ainews.idaeo.ai
 
 新网站单独累积 AI 流量，属于冷启动。内容上线在已有大量 AI 请求的平台，属于热启动。书中写明：IDAEO 平台（idaeo.ai）就是 AI 流量枢纽。四个子网域共用这个枢纽。
 
-（圖：見原頁）
+![为什么四个平台都放在 idaeo.ai 底下：上方冷启动时间轴，新网站，AI 流量从 0 开始累积，业界经验值约 90 天；下方热启动时间轴，内容上线在 AI 流量枢纽，经验值约 30 天，长度约为上方三分之一。右侧卡片：AI 流量枢纽＝idaeo.ai，必要条件：每月累积上千万次 AI 请求；IDAEO 平台月量：7](https://km.idaeo.ai/idaeo/architecture/shots/fig-2.zh-Hans.png)
 
 *图 2 冷启动与热启动（依书中 ｜ 第 6 章、 ｜ 图 6-6）。 ｜ 冷启动约 90 天是业界经验值，不是本站量测；热启动约 30 天是经验值，不是到站期限。上线在枢纽，可供既有爬虫读取；是否更快被取用，仍须另看纪录。复利领先目前是假说。*
 
@@ -130,7 +128,7 @@ AI
 
 书中图 2-5：AI 提到你，大致两种情况——它本来就记得你，或它当下上网去查。四条路最后都要过同一关：AI 选你、讲对你。
 
-（圖：見原頁）
+![被 AI 提到的 4 条路，四个平台各守一条。左组「AI 本来就记得你」涵盖第①条：AI 背过你，受训时读过你的公开网页，S3 抄回去训练，由 idaeo.ai 流量枢纽守。右组「AI 当下上网去查」涵盖第②③④条：②查到你的官网，读你自己写的介绍，由 AEO 守；③查到各平台上的你，读别人写到你的资料，由 AINew](https://km.idaeo.ai/idaeo/architecture/shots/fig-3.zh-Hans.png)
 
 *图 4 4 条路＋最后一关（路线照书中 ｜ 图 2-5）。 ｜ ② 官网对应 AEO，④ 第三方查证页对应 IDA，最后一关的「讲对」靠已验事实与 KM 的出处。③ 对应 AINews 是本提案的分工：AINews 由 IDAEO 撰写，属本方说法，不算外部印证。*
 
@@ -152,7 +150,7 @@ AI
 
 ## IDA 三方验证：每一条事实给一个结果
 
-（圖：見原頁）
+![IDA 三方验证：左栏三种来源——官方（政府说的，政府公开登记・官方登记核验）、本方（店家说的，店家官网与本人・原文存真）、第三方（外部的人说的，独立外部资料・多源交叉取证）——汇入中栏 IDA，IDAEO 验证引擎，执行交叉印证、引用准入、到期重验。验证原则：说到做到，有凭有据；没有证据的不写。右栏：每一条事实，一个](https://km.idaeo.ai/idaeo/architecture/shots/fig-4.zh-Hans.png)
 
 *图 7 三方验证模型（照书中 ｜ 图 4-1）。 ｜ 官方、本方、第三方三种来源合看，形成可信判断。结果逐条给出，不是整家店一个结果。资讯会更新，过了时效就到期重验。外部印证的前提是来源独立于店家：AINews 与 KM 里由 IDAEO 或店家写的内容，都不能算印证。验证模型以日本、台湾、香港大数据为基础，能否支撑可信事实，仍需实测结果支持。*
 
@@ -166,7 +164,7 @@ AI
 
 书中没有的，本篇提出；书中已有的，继续整合。新数据先发表在 km.idaeo.ai/idaeo，书每月出新版。第一版在 10/11 定版，到 10/25 已修订 11 次，每一版都留存档。
 
-（圖：見原頁）
+![一部会进步的书：理论、实务、平台三条线一起往前走。三条平行时间轨道由左到右：理论（书）线上有 10/11 第一版、10/13–10/25 修订 11 次；实务（实测数据）线上有 3/3 实测开始、10/8 数据截至 1.055 亿次请求；平台（四个子网域 AEO、IDA、KM、AINews）线上有 aeo.idaeo.](https://km.idaeo.ai/idaeo/architecture/shots/fig-5.zh-Hans.png)
 
 *图 8 一部会进步的书。 ｜ 日期与修订次数依 KM 上的更新日志。三条线各自前进：理论写进书，实务累积实测数据，平台把方法做成能用的服务。本篇提出的平台架构，下一版并入 ｜ 第 8 章，作为图 8-4。*
 
