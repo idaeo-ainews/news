@@ -226,4 +226,5 @@ AI
 
 ---
 正本：https://km.idaeo.ai/idaeo/architecture/?utm_source=github-news&utm_medium=article&utm_campaign=arch-20261208&utm_content=ARCH-github-news-zh-Hant
+
 AINews 公告：https://ainews.idaeo.ai/announcements?utm_source=github-news&utm_medium=article&utm_campaign=arch-20261208&utm_content=ARCH-github-news-zh-Hant-announce#idaeo-architecture-20261209
