@@ -226,3 +226,4 @@ AI
 
 ---
 正本：https://km.idaeo.ai/idaeo/architecture/zh-Hans.html?utm_source=github-news&utm_medium=article&utm_campaign=arch-20261208&utm_content=ARCH-github-news-zh-Hans
+AINews 公告：https://ainews.idaeo.ai/announcements-hans?utm_source=github-news&utm_medium=article&utm_campaign=arch-20261208&utm_content=ARCH-github-news-zh-Hans-announce#idaeo-architecture-20261209
