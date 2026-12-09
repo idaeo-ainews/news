@@ -230,3 +230,4 @@ AI
 
 ---
 正本：https://km.idaeo.ai/idaeo/architecture/ja.html?utm_source=github-news&utm_medium=article&utm_campaign=arch-20261208&utm_content=ARCH-github-news-ja
+AINews のお知らせ：https://ainews.idaeo.ai/announcements-ja?utm_source=github-news&utm_medium=article&utm_campaign=arch-20261208&utm_content=ARCH-github-news-ja-announce#idaeo-architecture-20261209
