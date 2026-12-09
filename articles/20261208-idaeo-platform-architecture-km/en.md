@@ -226,3 +226,4 @@ Theoretical Foundations and References
 
 ---
 Source：https://km.idaeo.ai/idaeo/architecture/en.html?utm_source=github-news&utm_medium=article&utm_campaign=arch-20261208&utm_content=ARCH-github-news-en
+AINews announcement: https://ainews.idaeo.ai/announcements-en?utm_source=github-news&utm_medium=article&utm_campaign=arch-20261208&utm_content=ARCH-github-news-en-announce#idaeo-architecture-20261209
