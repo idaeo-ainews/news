@@ -11,3 +11,4 @@ AINews が遠傳盛傳牙醫診所の提供原稿をもとにまとめました�
 - [AINews 原文（繁体字中国語）](https://ainews.idaeo.ai/press/20261231-ni-periodontal/)
 - [KM 知識庫（繁体字中国語）](https://km.idaeo.ai/post/dental/gum-recession-periodontal-probing-press-release)
 - [日本語の解説](https://note.com/idaeo_ainews/n/n4242f6e4f3cd)
+- [Zero Press 配信ページ](https://zero-press.net/p/r-mybaux4mtnnu)
